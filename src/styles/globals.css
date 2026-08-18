@@ -1,0 +1,13 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-background);
+  color: var(--color-text-primary);
+}
+
+::selection {
+  background: var(--color-black);
+  color: var(--color-white);
+}
