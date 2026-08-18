@@ -1,0 +1,19 @@
+.bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 32px;
+
+  padding-inline: var(--space-4);
+
+  background: var(--color-black);
+  color: var(--color-white);
+}
+
+.text {
+  font-size: 0.68rem;
+  font-weight: var(--font-weight-medium);
+  letter-spacing: 0.18em;
+  text-align: center;
+}

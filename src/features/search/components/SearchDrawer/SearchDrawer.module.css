@@ -1,0 +1,30 @@
+.search {
+  position: relative;
+}
+
+.icon {
+  position: absolute;
+
+  top: 50%;
+  left: var(--space-4);
+
+  z-index: 1;
+
+  transform: translateY(-50%);
+
+  color: var(--color-text-muted);
+
+  pointer-events: none;
+}
+
+.search input {
+  padding-left: 44px;
+}
+
+.hint {
+  margin-top: var(--space-4);
+
+  color: var(--color-text-secondary);
+
+  font-size: var(--font-size-sm);
+}

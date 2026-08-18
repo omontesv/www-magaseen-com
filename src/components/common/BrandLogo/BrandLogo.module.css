@@ -1,0 +1,21 @@
+.logo {
+  display: inline-flex;
+  align-items: flex-end;
+
+  color: var(--color-black);
+
+  line-height: 1;
+}
+
+.name {
+  font-size: 1.35rem;
+  font-weight: var(--font-weight-bold);
+  letter-spacing: -0.05em;
+}
+
+.domain {
+  margin-left: 2px;
+
+  font-size: 0.55rem;
+  font-weight: var(--font-weight-semibold);
+}
