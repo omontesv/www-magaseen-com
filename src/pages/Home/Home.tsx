@@ -1,25 +1,14 @@
-import { Container } from '@/components/ui'
+import {
+  BrandStatement,
+  HomeHero,
+} from '@/features/home'
 
 export function Home() {
   return (
-    <Container>
-      <div
-        style={{
-          minHeight: '70vh',
-          display: 'grid',
-          placeItems: 'center',
-          textAlign: 'center',
-        }}
-      >
-        <div>
-          <h1>MAGASEEN</h1>
+    <>
+      <HomeHero />
 
-          <p>
-            Store Shell funcionando
-            correctamente.
-          </p>
-        </div>
-      </div>
-    </Container>
+      <BrandStatement />
+    </>
   )
 }

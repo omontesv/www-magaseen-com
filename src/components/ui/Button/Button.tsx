@@ -11,6 +11,8 @@ type ButtonVariant =
   | 'primary'
   | 'secondary'
   | 'ghost'
+  | 'light'
+  | 'outlineLight'
 
 type ButtonSize =
   | 'sm'

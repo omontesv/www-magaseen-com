@@ -85,3 +85,28 @@
 .fullWidth {
   width: 100%;
 }
+
+.light {
+  background: var(--color-white);
+  color: var(--color-black);
+}
+
+.light:not(:disabled):hover {
+  background: var(--color-gray-200);
+}
+
+.outlineLight {
+  border-color:
+    rgb(255 255 255 / 0.6);
+
+  background: transparent;
+
+  color: var(--color-white);
+}
+
+.outlineLight:not(:disabled):hover {
+  border-color: var(--color-white);
+
+  background:
+    rgb(255 255 255 / 0.08);
+}
