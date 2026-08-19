@@ -1,0 +1,1 @@
+export { EssentialProduct } from './EssentialProduct'

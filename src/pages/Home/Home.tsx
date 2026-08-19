@@ -1,6 +1,8 @@
 import {
   BrandStatement,
+  EssentialProduct,
   HomeHero,
+  ServicesSection,
 } from '@/features/home'
 
 export function Home() {
@@ -9,6 +11,10 @@ export function Home() {
       <HomeHero />
 
       <BrandStatement />
+
+      <EssentialProduct />
+
+      <ServicesSection />
     </>
   )
 }

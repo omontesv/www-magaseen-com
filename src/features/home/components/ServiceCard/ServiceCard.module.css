@@ -1,0 +1,112 @@
+.card {
+  display: flex;
+  flex-direction: column;
+
+  min-height: 420px;
+
+  padding: var(--space-6);
+
+  border-top:
+    1px solid
+    var(--color-border);
+
+  transition:
+    background-color var(--transition-base),
+    color var(--transition-base);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.number {
+  color: var(--color-text-secondary);
+
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-semibold);
+
+  letter-spacing: 0.15em;
+}
+
+.icon {
+  width: 20px;
+  height: 20px;
+
+  transition:
+    transform var(--transition-base);
+}
+
+.content {
+  margin-top: auto;
+}
+
+.title {
+  font-size:
+    clamp(
+      2.4rem,
+      5vw,
+      4.5rem
+    );
+
+  letter-spacing: -0.055em;
+  line-height: 0.95;
+}
+
+.description {
+  max-width: 380px;
+
+  margin-top: var(--space-5);
+
+  color: var(--color-text-secondary);
+
+  font-size: var(--font-size-sm);
+}
+
+.link {
+  display: inline-flex;
+  align-items: center;
+
+  align-self: flex-start;
+
+  gap: var(--space-2);
+
+  margin-top: var(--space-8);
+
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+}
+
+.link svg {
+  transition:
+    transform var(--transition-base);
+}
+
+.card:hover .icon {
+  transform:
+    translate(3px, -3px);
+}
+
+.link:hover svg {
+  transform:
+    translate(3px, -3px);
+}
+
+@media (min-width: 1024px) {
+  .card {
+    min-height: 520px;
+
+    padding:
+      var(--space-8)
+      var(--space-6);
+
+    border-right:
+      1px solid
+      var(--color-border);
+  }
+
+  .card:last-child {
+    border-right: 0;
+  }
+}

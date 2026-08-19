@@ -1,0 +1,319 @@
+.section {
+  overflow: hidden;
+
+  padding-block:
+    clamp(96px, 12vw, 180px);
+
+  background: var(--color-black);
+  color: var(--color-white);
+}
+
+.grid {
+  display: grid;
+
+  gap:
+    clamp(
+      var(--space-12),
+      8vw,
+      var(--space-24)
+    );
+
+  align-items: center;
+}
+
+.visual {
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+
+  min-height: 520px;
+
+  padding: var(--space-5);
+
+  overflow: hidden;
+
+  border:
+    1px solid
+    rgb(255 255 255 / 0.14);
+
+  background:
+    radial-gradient(
+      circle at 50% 45%,
+      rgb(255 255 255 / 0.09),
+      transparent 45%
+    ),
+    var(--color-black);
+}
+
+.visualMeta {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-4);
+
+  color: var(--color-gray-500);
+
+  font-size: 0.625rem;
+  font-weight: var(--font-weight-semibold);
+
+  letter-spacing: 0.16em;
+}
+
+.garment {
+  position: absolute;
+
+  top: 50%;
+  left: 50%;
+
+  display: grid;
+  place-items: center;
+
+  width: min(62%, 360px);
+  aspect-ratio: 0.82;
+
+  transform:
+    translate(-50%, -50%);
+
+  background:
+    linear-gradient(
+      145deg,
+      var(--color-gray-800),
+      var(--color-gray-950)
+    );
+
+  clip-path:
+    polygon(
+      28% 5%,
+      39% 0,
+      45% 7%,
+      55% 7%,
+      61% 0,
+      72% 5%,
+      100% 20%,
+      88% 43%,
+      76% 36%,
+      76% 100%,
+      24% 100%,
+      24% 36%,
+      12% 43%,
+      0 20%
+    );
+
+  box-shadow:
+    0 40px 80px
+    rgb(0 0 0 / 0.35);
+}
+
+.garmentLabel {
+  color:
+    rgb(255 255 255 / 0.16);
+
+  font-size:
+    clamp(
+      0.6rem,
+      1.5vw,
+      0.85rem
+    );
+
+  font-weight: var(--font-weight-semibold);
+
+  letter-spacing: 0.3em;
+}
+
+.visualCaption {
+  position: relative;
+
+  margin-top: auto;
+
+  color: var(--color-gray-500);
+
+  font-size: 0.625rem;
+  font-weight: var(--font-weight-semibold);
+
+  letter-spacing: 0.18em;
+}
+
+.content {
+  max-width: 680px;
+}
+
+.eyebrow {
+  margin-bottom: var(--space-5);
+
+  color: var(--color-gray-500);
+
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-semibold);
+
+  letter-spacing: 0.2em;
+}
+
+.title {
+  font-size:
+    clamp(
+      3rem,
+      7vw,
+      7rem
+    );
+
+  letter-spacing: -0.06em;
+  line-height: 0.9;
+}
+
+.title span {
+  color: var(--color-gray-500);
+}
+
+.description {
+  max-width: 560px;
+
+  margin-top: var(--space-8);
+
+  color: var(--color-gray-300);
+
+  font-size:
+    clamp(
+      var(--font-size-base),
+      1.6vw,
+      var(--font-size-lg)
+    );
+}
+
+.compositions {
+  display: grid;
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+
+  margin-top:
+    clamp(
+      var(--space-10),
+      6vw,
+      var(--space-16)
+    );
+
+  border-top:
+    1px solid
+    rgb(255 255 255 / 0.16);
+
+  border-bottom:
+    1px solid
+    rgb(255 255 255 / 0.16);
+}
+
+.composition {
+  display: flex;
+  align-items: flex-start;
+
+  gap: var(--space-4);
+
+  padding:
+    var(--space-6)
+    var(--space-4);
+}
+
+.composition:first-child {
+  padding-left: 0;
+
+  border-right:
+    1px solid
+    rgb(255 255 255 / 0.16);
+}
+
+.weight {
+  font-size:
+    clamp(
+      2.4rem,
+      5vw,
+      4.5rem
+    );
+
+  font-weight: var(--font-weight-bold);
+
+  letter-spacing: -0.06em;
+  line-height: 0.85;
+}
+
+.composition strong {
+  font-size: var(--font-size-xs);
+  letter-spacing: 0.15em;
+}
+
+.composition p {
+  margin-top: var(--space-2);
+
+  color: var(--color-gray-500);
+
+  font-size: var(--font-size-xs);
+}
+
+.features {
+  display: grid;
+
+  margin-top: var(--space-8);
+}
+
+.features li {
+  display: flex;
+  align-items: center;
+
+  gap: var(--space-3);
+
+  min-height: 48px;
+
+  border-bottom:
+    1px solid
+    rgb(255 255 255 / 0.12);
+
+  color: var(--color-gray-300);
+
+  font-size: var(--font-size-sm);
+}
+
+.features li span {
+  color: var(--color-gray-600);
+}
+
+.actions {
+  margin-top: var(--space-8);
+}
+
+.actions > a {
+  display: inline-flex;
+}
+
+@media (min-width: 768px) {
+  .visual {
+    min-height: 680px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .grid {
+    grid-template-columns:
+      minmax(0, 1fr)
+      minmax(0, 0.9fr);
+  }
+
+  .visual {
+    min-height: 760px;
+  }
+}
+
+@media (max-width: 479px) {
+  .compositions {
+    grid-template-columns: 1fr;
+  }
+
+  .composition:first-child {
+    padding-left: 0;
+
+    border-right: 0;
+    border-bottom:
+      1px solid
+      rgb(255 255 255 / 0.16);
+  }
+
+  .composition {
+    padding-inline: 0;
+  }
+}
