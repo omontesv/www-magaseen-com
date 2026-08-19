@@ -1,0 +1,57 @@
+.card {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+
+  gap: var(--space-5);
+
+  padding-block: var(--space-7, 28px);
+
+  border-top:
+    1px solid
+    rgb(255 255 255 / 0.14);
+}
+
+.number {
+  color: var(--color-gray-600);
+
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-semibold);
+
+  letter-spacing: 0.15em;
+}
+
+.content {
+  min-width: 0;
+}
+
+.title {
+  font-size:
+    clamp(
+      2rem,
+      5vw,
+      4.5rem
+    );
+
+  letter-spacing: -0.055em;
+  line-height: 0.95;
+}
+
+.description {
+  max-width: 520px;
+
+  margin-top: var(--space-4);
+
+  color: var(--color-gray-400);
+
+  font-size: var(--font-size-sm);
+}
+
+@media (min-width: 768px) {
+  .card {
+    grid-template-columns:
+      80px
+      minmax(0, 1fr);
+
+    padding-block: var(--space-8);
+  }
+}

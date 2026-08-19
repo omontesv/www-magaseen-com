@@ -1,4 +1,6 @@
 export * from './components/BrandStatement'
 export * from './components/EssentialProduct'
+export * from './components/HomeCta'
 export * from './components/HomeHero'
+export * from './components/MarketsSection'
 export * from './components/ServicesSection'

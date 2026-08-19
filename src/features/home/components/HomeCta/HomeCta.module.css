@@ -1,0 +1,149 @@
+.section {
+  position: relative;
+
+  overflow: hidden;
+
+  padding-block:
+    clamp(
+      100px,
+      14vw,
+      220px
+    );
+
+  background: var(--color-white);
+  color: var(--color-black);
+}
+
+.section::after {
+  position: absolute;
+
+  right: -10%;
+  bottom: -50%;
+
+  width: 60vw;
+  height: 60vw;
+
+  border:
+    1px solid
+    var(--color-border);
+
+  border-radius: 50%;
+
+  content: '';
+
+  pointer-events: none;
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+}
+
+.eyebrow {
+  margin-bottom:
+    clamp(
+      var(--space-8),
+      6vw,
+      var(--space-16)
+    );
+
+  color: var(--color-text-secondary);
+
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-semibold);
+
+  letter-spacing: 0.2em;
+}
+
+.title {
+  max-width: 1200px;
+
+  font-size:
+    clamp(
+      4rem,
+      12vw,
+      11rem
+    );
+
+  letter-spacing: -0.075em;
+  line-height: 0.78;
+}
+
+.bottom {
+  display: grid;
+
+  gap: var(--space-8);
+
+  margin-top:
+    clamp(
+      var(--space-12),
+      8vw,
+      var(--space-20)
+    );
+}
+
+.description {
+  max-width: 520px;
+
+  color: var(--color-text-secondary);
+
+  font-size:
+    clamp(
+      var(--font-size-base),
+      1.8vw,
+      var(--font-size-lg)
+    );
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+
+  gap: var(--space-6);
+}
+
+.actions > a:first-child {
+  display: inline-flex;
+}
+
+.serviceLink {
+  display: inline-flex;
+  align-items: center;
+
+  gap: var(--space-2);
+
+  min-height: 44px;
+
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+}
+
+.serviceLink svg {
+  transition:
+    transform var(--transition-base);
+}
+
+.serviceLink:hover svg {
+  transform:
+    translate(3px, -3px);
+}
+
+.serviceLink:focus-visible {
+  outline: 2px solid var(--color-black);
+  outline-offset: 4px;
+}
+
+@media (min-width: 768px) {
+  .bottom {
+    grid-template-columns:
+      minmax(0, 1fr)
+      auto;
+
+    align-items: end;
+  }
+
+  .actions {
+    justify-content: flex-end;
+  }
+}
